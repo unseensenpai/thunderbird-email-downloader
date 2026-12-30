@@ -14,6 +14,6 @@
     "build:xpi": "npm run build && node scripts/zip-to-xpi.mjs"
   },
   "devDependencies": {
-    "web-ext": "^8.3.0"
+    "web-ext": "^10.10.0"
   }
 }
